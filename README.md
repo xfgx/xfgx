@@ -15,7 +15,7 @@ Right now I'm building [Chameleon](https://github.com/xfgx/Chameleon-CITP-VPN), 
 ## What I've done so far
 
 - **Got full access to the admin panel of a crypto platform** through a flaw in its Telegram login. I can't name the platform; the owners asked me not to.
-- **Bug bounties.** I've taken part in plenty of programs. No prize money yet :3
+- **Bug bounties.** I've taken part in plenty of programs.
 - **Hunting for bugs in different places:**
   - AI agent runtimes and the environments they run in;
   - game engines and networking libraries (ENet);
